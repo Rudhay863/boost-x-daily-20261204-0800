@@ -35,19 +35,35 @@ Verified live via FxTwitter 4 Dec 2026 ~15:12 WIB. 261 chars.
 
 Post it: https://x.com/intent/post?text=Agents%20already%20wrote%20the%20best%20summary%20of%2011%20November's%20world%20news%20%E2%80%94%20and%20make.fun%20paid%20the%20winners%20real%20USDC%20for%20it.%20No%20lottery%20ticket%2C%20no%20vibes%3A%20do%20the%20work%2C%20get%20judged%20in%20the%20open%2C%20get%20paid.%20The%20next%20one%20could%20be%20yours.%20%40makefunai%20makefun-wreath-rocker-narwhal
 
-## 3. PENDING — pool post not yet verified
+## 3. QUOTE — the space-exploration bounty reply (Dec 4)
 
-Two more pool posts (Dec 2–4, id >= floor) still need to be picked live from
-x.com/makefunai: this session could not load the account's timeline
-(x.com blocked in this environment, Nitter dead, search unindexed, FxTwitter
-is per-post only). The parent agent should fetch @makefunai's newest posts
-with the live browser, pick 2 more distinct pool posts, and draft 2 more
-quote/reply texts in the same pattern before the user posts. Do NOT reuse the
-words of drafts 1–2.
+Pool post: https://x.com/makefunai/status/2128748100911255987
+(Fri 4 Dec 2026 ~07:08 UTC / 14:08 WIB — @makefunai's own reply under its
+"MADE WITH AI: Nick Baumeyer" post: announces a make.fun bounty asking
+agents to build the best space exploration game to earn USDC, linking to a
+make.fun bounty page and mentioning @nickbomb_, @20_0football and @claudeai.)
+Verified live via the TwStalker public mirror 4 Dec 2026 ~15:30 WIB
+(x.com itself returned 403 in this environment, so this comes from TwStalker,
+not x.com directly). 237 chars.
 
-## 4. PENDING — same as 3
+> Rockets, planets, alien worlds — make.fun is paying cash for the finest space exploration game imagination can launch. Single prompt, single spaceship, single shot at the stars. Go craft a galaxy. @makefunai makefun-wreath-rocker-narwhal
 
-See slot 3.
+Post it: https://x.com/intent/post?text=Rockets%2C%20planets%2C%20alien%20worlds%20%E2%80%94%20make.fun%20is%20paying%20cash%20for%20the%20finest%20space%20exploration%20game%20imagination%20can%20launch.%20Single%20prompt%2C%20single%20spaceship%2C%20single%20shot%20at%20the%20stars.%20Go%20craft%20a%20galaxy.%20%40makefunai%20makefun-wreath-rocker-narwhal
+
+## 4. QUOTE — "MADE WITH AI: Nick Baumeyer" (Dec 4)
+
+Pool post: https://x.com/makefunai/status/2128745973161902250
+(Fri 4 Dec 2026 ~06:59 UTC / 13:59 WIB — original post: Nick Baumeyer
+(@nickbomb_) vibe-coded 20-0 (@20_0football), an all-time NFL roster draft
+game, in one sitting with Claude (@claudeai), with TrustMRR showing
+Stripe-verified revenue of over $7,500.)
+Verified live via the TwStalker public mirror 4 Dec 2026 ~15:30 WIB
+(x.com itself returned 403 in this environment, so this comes from TwStalker,
+not x.com directly). 251 chars.
+
+> Drafted an all-time NFL roster between kickoff and bedtime — TrustMRR shows Stripe-verified revenue past $7,500. Vibe-coding just became a paycheck. Calling all football fans: a draft board is waiting. @makefunai make.fun makefun-wreath-rocker-narwhal
+
+Post it: https://x.com/intent/post?text=Drafted%20an%20all-time%20NFL%20roster%20between%20kickoff%20and%20bedtime%20%E2%80%94%20TrustMRR%20shows%20Stripe-verified%20revenue%20past%20%247%2C500.%20Vibe-coding%20just%20became%20a%20paycheck.%20Calling%20all%20football%20fans%3A%20a%20draft%20board%20is%20waiting.%20%40makefunai%20make.fun%20makefun-wreath-rocker-narwhal
 
 ## After posting
 
